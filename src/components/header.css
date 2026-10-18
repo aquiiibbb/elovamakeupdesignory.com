@@ -21,6 +21,8 @@
 
 /* Enhanced Logo Area & Subtitle */
 .elovaa-header__logo-wrapper {
+  --logo-h: 54px;
+  width: calc(var(--logo-h) * 795 / 314);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -34,19 +36,26 @@
 }
 
 .elovaa-header__logo-img {
-  height: 38px;
+  height: var(--logo-h);
   width: auto;
-  max-width: 180px;
+  max-width: none;
   object-fit: contain;
   filter: contrast(1.1) brightness(0.95);
 }
 
+/* Tagline: starts exactly under "L" and ends exactly at the first "A" of ELOVAA.
+   (Logo image is 795x314; L starts at x=177, first A ends at x=621.) */
 .elovaa-header__logo-tagline {
-  font-size: 8px;
+  display: block;
+  width: 55.85%;          /* (621 - 177) / 795 */
+  margin-left: 22.26%;    /* 177 / 795 */
+  margin-top: calc(var(--logo-h) * -0.14);
+  height: auto;
+  overflow: visible;
+  fill: #555555;
+  font-family: inherit;
+  font-size: 38px;        /* viewBox units, scales with the logo */
   font-weight: 700;
-  letter-spacing: 1.5px;
-  color: #555555;
-  margin-top: 2px;
   text-transform: uppercase;
 }
 
@@ -299,6 +308,10 @@
 
 /* Responsive Trigger */
 @media (max-width: 1024px) {
+  .elovaa-header__logo-wrapper {
+    --logo-h: 46px;
+  }
+
   .elovaa-header__inner {
     padding: 12px 20px;
   }

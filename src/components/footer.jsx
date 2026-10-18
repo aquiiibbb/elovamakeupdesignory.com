@@ -5,12 +5,11 @@ import logo from "../assets/logo.png";
 import {
   FaFacebookF,
   FaInstagram,
-  FaTwitter,
-  FaCamera,
+  FaYoutube,
+  FaWhatsapp,
   FaHeart,
   FaPhoneAlt,
   FaEnvelopeOpenText,
-  FaSearch,
   FaClock,
   FaGlobe,
   FaBook,
@@ -36,8 +35,8 @@ const Footer = () => {
           <div className="social-icons">
             <a href="#" aria-label="Facebook"><FaFacebookF /></a>
             <a href="#" aria-label="Instagram"><FaInstagram /></a>
-            <a href="#" aria-label="Twitter"><FaTwitter /></a>
-            <a href="#" aria-label="Pinterest"><FaCamera /></a>
+            <a href="#" aria-label="YouTube"><FaYoutube /></a>
+            <a href="https://wa.me/917890009119" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><FaWhatsapp /></a>
           </div>
         </div>
 
@@ -55,15 +54,11 @@ const Footer = () => {
             </li>
             <li>
               <FaPhoneAlt className="footer-icon" />
-              <a href="tel: 7890009119">+91-7890009119</a>
+              <a href="tel:7890009119">+91-7890009119</a>
             </li>
             <li>
               <FaEnvelopeOpenText className="footer-icon" />
               <a href="/contactus">Contact Us</a>
-            </li>
-            <li>
-              <FaSearch className="footer-icon" />
-              <a href="/elovaalocator">Find a Location</a>
             </li>
           </ul>
         </div>

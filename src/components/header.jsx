@@ -37,15 +37,7 @@ const NAV_ITEMS = [
       { label: 'BECOME A RETAILER', href: '/becomearetailer' },
     ],
   },
-  {
-    label: 'FIND US',
-    href: '#',
-    items: [
-      { label: 'ELOVAA DIRECTORY', href: '/elovaadirectory' },
-      { label: 'ELOVAA LOCATOR', href: '/elovaalocator' },
-      { label: 'CONTACT US', href: '/contactus' },
-    ],
-  },
+  { label: 'CONTACT US', href: '/contactus' },
 ];
 
 function Header() {
@@ -67,7 +59,14 @@ function Header() {
         {/* LOGO WITH TAGLINE */}
         <a href="/" className="elovaa-header__logo-wrapper">
           <img src={logo} alt="ELOVAA Logo" className="elovaa-header__logo-img" />
-          <span className="elovaa-header__logo-tagline">Beauty Academy</span>
+          <svg
+            className="elovaa-header__logo-tagline"
+            viewBox="0 0 444 44"
+            role="img"
+            aria-label="Beauty Academy"
+          >
+            <text x="0" y="36" textLength="444" lengthAdjust="spacing">BEAUTY ACADEMY</text>
+          </svg>
         </a>
 
         {/* DESKTOP NAVIGATION MENU */}
